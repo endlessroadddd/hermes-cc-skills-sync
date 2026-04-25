@@ -74,6 +74,12 @@ ln -s ~/hermes-cc-skills-sync/sync-skills.sh ~/sync-skills.sh
 </plist>
 ```
 
+## 已包含 Skills
+
+| Skill | 分类 | 功能 |
+|-------|------|------|
+| **deslop** | writing | 去除 AI 写作痕迹，去除"不是X而是Y"、废话过渡、黑话词汇、标点滥用等，让文字更自然 |
+
 ## 推荐使用场景
 
 - 你在 Hermes 创建/修改了 skill，想在 Claude Code 里用
